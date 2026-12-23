@@ -52,7 +52,7 @@ def submit():
 
 ### Full Example — Signup Form
 
-`app.py`:
+`table.py`:
 
 ```python
 from flask import Flask, request, render_template

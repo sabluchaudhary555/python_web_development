@@ -118,7 +118,7 @@ app.config['JSONIFY_PRETTYPRINT_REGULAR'] = True
 
 ## 9. Loading Configurations from a File
 
-Instead of setting configurations inside `app.py`, they can be stored in a separate configuration file named `config.py`.
+Instead of setting configurations inside `table.py`, they can be stored in a separate configuration file named `config.py`.
 
 **config.py:**
 ```python

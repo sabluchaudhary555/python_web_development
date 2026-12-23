@@ -225,7 +225,7 @@ Static files should **never** be hardcoded (e.g. `<link href="/static/style.css"
 
 ### Full Example — Template + Static Files Combined
 
-**`app.py`:**
+**`table.py`:**
 ```python
 from flask import Flask, render_template
 

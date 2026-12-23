@@ -180,7 +180,7 @@ No errors on import = Flask is successfully installed.
 
 ### Step 5: Create a Minimal App and Run It
 
-**`app.py`:**
+**`table.py`:**
 ```python
 from flask import Flask
 
@@ -196,7 +196,7 @@ if __name__ == "__main__":
 
 **Run it:**
 ```bash
-python app.py
+python table.py
 ```
 
 **Expected output:**

@@ -23,7 +23,7 @@ app.config.from_object(selected_config)
 # 2. Priority Override / Direct Assignment Demonstration
 # Direct assignment runs AFTER from_object(), overriding the class value.
 # -------------------------------------------------------------------------
-app.config["CUSTOM_OVERRIDE_FLAG"] = "Applied directly inside app.py"
+app.config["CUSTOM_OVERRIDE_FLAG"] = "Applied directly inside table.py"
 # app.config['ITEMS_PER_PAGE'] = 50  # Uncomment to override class default
 
 
